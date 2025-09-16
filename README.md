@@ -133,13 +133,6 @@ Correlation matrix showing relationships between all numerical features in the d
 4. **BMI calculation** adds valuable insights beyond individual height/weight measurements
 5. **Lifestyle factors** (smoking, alcohol, activity) show weaker associations than expected, possibly due to data collection methods or other confounding factors
 
-## How to Generate the Visualizations
-
-To reproduce all the visualizations shown above:
-
-1. **Run the Jupyter notebook**: Execute all cells in `Visualization.ipynb`
-2. **Generate image files**: The notebook includes code to automatically save all plots as PNG files in the `images/` directory
-3. **View results**: All visualizations will be displayed in the notebook and saved as high-resolution images
 
 ## Repository Contents
 
@@ -148,13 +141,7 @@ To reproduce all the visualizations shown above:
 - 📂 **images/**: Directory containing all visualization PNG files
 - 📄 **README.md**: This comprehensive analysis and documentation
 
-## Future Work Recommendations
 
-1. Statistical significance testing for observed patterns
-2. Feature engineering (age in years, BMI categories)
-3. Machine learning model development for prediction
-4. Cross-validation of findings with medical literature
-5. Investigation of potential data quality issues in lifestyle variables
 
 ---
 
